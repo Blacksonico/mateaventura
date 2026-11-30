@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <title>MateAventura · Aprende y Crea</title>
+  <meta name="description" content="Una feria de siete juegos matemáticos para primaria. Descubre tu nivel y juega con el Señor Gato.">
+  <link rel="icon" href="recursos/senor-gato-logro.webp">
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="juegos.css">
+  <script defer src="juegos-modelo.js"></script>
+  <script defer src="juegos.js"></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="topbar"><nav class="container top-inner" aria-label="Navegación principal">
+    <a class="wordmark" id="marca" href="#inicio"><span class="brand-icon" aria-hidden="true">M</span><span>Mate<span>Aventura</span></span></a>
+    <div class="top-links"><a id="nav-inicio" href="#inicio">Inicio</a><a id="nav-juegos" href="#juegos">Mis juegos</a><button id="audio-toggle" type="button" aria-pressed="true"><span id="audio-icon" aria-hidden="true"></span><span id="audio-label">Sonido</span></button></div>
+  </nav></header>
+  <main class="container game-shell" id="contenido" tabindex="-1">
+    <noscript>Activa JavaScript en tu navegador para jugar con el Señor Gato.</noscript>
+    <div id="lobby">
+      <section class="fair-hero" aria-labelledby="portada">
+        <div class="cover-story">
+          <span class="series"><span aria-hidden="true"></span> Aprende y Crea</span>
+          <h1 id="portada" tabindex="-1">La feria de las<br><em>matemáticas</em></h1>
+          <p id="bienvenida">Soy el Señor Gato. Resuelve ocho retos cortos conmigo y descubre tus juegos.</p>
+          <div class="hero-actions"><button class="btn-game primary" id="principal" type="button"><span class="triangle" aria-hidden="true"></span><span id="accion-principal">Empezar mi aventura</span></button><button id="repetir" class="text-button" type="button" hidden>Repetir la prueba</button></div>
+        </div>
+        <div class="fair-art">
+          <div class="halo" aria-hidden="true"></div>
+          <span class="math-deco d1" aria-hidden="true">+</span><span class="math-deco d2" aria-hidden="true">÷</span><span class="math-deco d3" aria-hidden="true">×</span>
+          <img class="hero-cat" src="recursos/senor-gato.webp" width="910" height="840" alt="El Señor Gato te saluda con su libro de matemáticas.">
+          <span class="cat-label">Señor Gato</span>
+        </div>
+      </section>
+      <section id="juegos" aria-labelledby="elige-juego">
+        <div class="game-grid-head"><div><h2 id="elige-juego" tabindex="-1">Mis juegos</h2><p id="list-intro">Completa la prueba inicial para jugar a tu nivel.</p></div><span class="progress-chip" id="total-juegos">7 aventuras</span></div>
+        <div id="juegos-lista" class="game-grid"></div>
+      </section>
+    </div>
+    <section class="game-workspace" id="workspace" aria-labelledby="actividad-titulo" hidden>
+      <div class="play-toolbar"><button class="text-button" id="volver-juegos" type="button">Volver al inicio</button><span id="contador"></span></div>
+      <div class="stage">
+        <div class="progress-line" id="barra" aria-hidden="true"></div>
+        <header class="stage-head">
+          <div><p id="etapa" class="eyebrow"></p><h1 id="actividad-titulo" tabindex="-1" aria-describedby="instruccion"></h1><p id="instruccion"></p></div>
+          <img id="gato-juego" src="recursos/senor-gato-pista.webp" width="384" height="384" alt="Señor Gato">
+        </header>
+        <div id="tablero"></div>
+        <p class="game-status" id="estado-juego" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+        <div id="acciones-juego" class="game-actions"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span><strong>Aprende y Crea</strong> · MateAventura</span><button class="text-button" id="docente" type="button">Guía docente</button></div></footer>
+  <dialog id="guia" aria-labelledby="guia-titulo">
+    <div class="doc-header"><div><p class="eyebrow">Aprende y Crea</p><h2 id="guia-titulo">Guía docente</h2></div><form method="dialog"><button class="btn-game secondary">Cerrar</button></form></div>
+    <p>La feria parte de situaciones conocidas, permite manipular objetos y acompaña el error con una pista. Cada logro exige resolver tres rondas. El estudiante puede explorar sin límite de tiempo ni pérdida de vidas.</p>
+    <h3>Cómo leer el diagnóstico</h3>
+    <p>Las ocho preguntas retoman las cuatro operaciones dos veces. Cuenta el primer intento de cada pregunta. Con 0–3 aciertos se inicia en Explorador, con 4–6 en Aventurero y con 7–8 en Maestro. Repetir la prueba recalcula los niveles iniciales y conserva los logros.</p>
+    <p>En Explorador la estrategia visual aparece al empezar. En Aventurero aparece tras un error. En Maestro se abre al pedir una pista. Si hubo 0 de 2 aciertos en una operación, su juego comienza con apoyo en cualquier nivel. Los errores siempre reciben orientación. Las representaciones manipulables y la pista están disponibles en los tres niveles.</p>
+    <h3>Matriz de validación pedagógica</h3><div id="matriz-docente"></div>
+    <h3>Qué observar durante el juego</h3>
+    <p>Comprueba si el estudiante explica qué representan las cantidades, corrige su modelo con una pista y resuelve una ronda semejante con mayor autonomía. Los umbrales son decisiones del prototipo. Su adecuación al grado y el efecto sobre la motivación requieren observación en aula.</p>
+    <p class="source-note">Fuente del diseño: guía Edumate del equipo Aprende y Crea, pp. 4, 6–8. La p. 4 define la interacción y el acompañamiento. Las pp. 6–7 fundamentan Ausubel, Piaget, juego y DUA. La p. 8 organiza los cinco módulos.</p>
+    <p id="practica-original"><a href="formulario.html">Abrir el cuestionario de práctica original</a></p>
+  </dialog>
+</body>
+</html>

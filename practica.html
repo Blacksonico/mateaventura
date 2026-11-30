@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MateAventura · Aprende y Crea</title>
+  <meta name="description" content="Practica sumas, restas, multiplicaciones y divisiones con el Señor Gato en una aventura matemática para primaria.">
+  <link rel="icon" href="recursos/aprende-y-crea.webp">
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lib/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-sm container" aria-label="Navegación principal">
+      <a class="navbar-brand" href="index.html"><img src="recursos/aprende-y-crea.webp" width="44" height="44" alt="">Aprende y Crea</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="navbar-nav">
+          <a class="nav-link" href="index.html" aria-current="page">Inicio</a>
+          <a class="nav-link" href="practica.html#misiones">Misiones</a>
+          <a class="nav-link" href="juegos.html">Juegos</a>
+          <a class="nav-link" href="formulario.html">Mi reto</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenido" class="container">
+    <section class="notebook" aria-labelledby="portada">
+      <div class="binding" aria-hidden="true"></div>
+      <div class="cover-copy">
+        <span class="paper-label">Matemáticas para primaria</span>
+        <h1 id="portada">Mate<span>Aventura</span></h1>
+        <p>¡Hola! Soy el <strong>Señor Gato</strong>. ¿Me ayudas a contar mis libros, juntar fichas y repartir frutas?</p>
+        <a class="btn btn-ink" href="juegos.html"><i class="play" aria-hidden="true"></i> Ir a los juegos</a>
+      </div>
+      <div class="cover-art">
+        <span class="twinkle big" aria-hidden="true"></span><span class="twinkle small" aria-hidden="true"></span>
+        <img src="recursos/senor-gato.webp" alt="El Señor Gato, con gafas y un libro de matemáticas, levanta el pulgar." width="910" height="840">
+      </div>
+    </section>
+
+    <section class="home-games" aria-labelledby="home-games-title">
+      <div><span class="paper-label">7 juegos nuevos</span><h2 id="home-games-title">Elige tu próxima aventura</h2>
+      <p>Reparte frutas, arma un tren y descubre más retos. Una prueba corta ajusta el nivel a lo que ya sabes.</p></div>
+      <div class="home-buttons"><a class="btn btn-ink" href="juegos.html">Ver los juegos</a><a class="back-link" href="juegos.html?modo=diagnostico">Hacer la prueba inicial</a></div>
+    </section>
+    <section id="misiones" class="missions" aria-labelledby="titulo-misiones">
+      <h2 id="titulo-misiones">Preguntas de práctica</h2>
+      <p class="subheading">Elige una operación para resolver cinco retos con el Señor Gato.</p>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3">
+          <div class="col">
+            <article class="mission-card sumas">
+              <span class="operation" aria-hidden="true">+</span>
+              <h3><a class="stretched-link" href="formulario.html?mision=sumas">Sumas</a></h3>
+              <p>Junta dos cantidades y descubre cuántas hay en total.</p>
+              <span class="card-entry" aria-hidden="true">Practicar <i class="play"></i></span>
+            </article>
+          </div>
+          <div class="col">
+            <article class="mission-card restas">
+              <span class="operation" aria-hidden="true">−</span>
+              <h3><a class="stretched-link" href="formulario.html?mision=restas">Restas</a></h3>
+              <p>Quita, compara y descubre cuánto queda.</p>
+              <span class="card-entry" aria-hidden="true">Practicar <i class="play"></i></span>
+            </article>
+          </div>
+          <div class="col">
+            <article class="mission-card multiplicaciones">
+              <span class="operation" aria-hidden="true">×</span>
+              <h3><a class="stretched-link" href="formulario.html?mision=multiplicaciones">Multiplicaciones</a></h3>
+              <p>Forma grupos iguales y cuéntalos de un salto.</p>
+              <span class="card-entry" aria-hidden="true">Practicar <i class="play"></i></span>
+            </article>
+          </div>
+          <div class="col">
+            <article class="mission-card divisiones">
+              <span class="operation" aria-hidden="true">÷</span>
+              <h3><a class="stretched-link" href="formulario.html?mision=divisiones">Divisiones</a></h3>
+              <p>Reparte por igual para que todos reciban lo mismo.</p>
+              <span class="card-entry" aria-hidden="true">Practicar <i class="play"></i></span>
+            </article>
+          </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span><strong>Aprende y Crea</strong> <span aria-hidden="true">/</span> MateAventura</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+  </footer>
+</body>
+</html>

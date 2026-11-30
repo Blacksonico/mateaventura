@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi reto matemático · Aprende y Crea</title>
+  <meta name="description" content="Resuelve cinco preguntas de MateAventura y recibe pistas del Señor Gato.">
+  <link rel="icon" href="recursos/aprende-y-crea.webp">
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lib/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-sm container" aria-label="Navegación principal">
+      <a class="navbar-brand" href="index.html"><img src="recursos/aprende-y-crea.webp" width="44" height="44" alt="">Aprende y Crea</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+        <div class="navbar-nav">
+          <a class="nav-link" href="index.html">Inicio</a>
+          <a class="nav-link" href="practica.html#misiones">Misiones</a>
+          <a class="nav-link" href="juegos.html">Juegos</a>
+          <a class="nav-link" href="formulario.html" aria-current="page">Mi reto</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="contenido" class="container activity">
+    <a href="practica.html#misiones" class="back-link">Volver a misiones</a>
+    <div class="activity-layout">
+      <aside class="guide">
+        <span class="paper-label">Cuaderno de práctica</span>
+        <h1 id="titulo-reto">Reto mixto</h1>
+        <p id="descripcion-reto">Suma, resta, multiplica y reparte en cinco situaciones de la vida diaria.</p>
+        <img src="recursos/senor-gato.webp" width="910" height="840" alt="Señor Gato, tu guía de matemáticas">
+      </aside>
+      <div class="activity-panel">
+        <noscript><p>Activa JavaScript en tu navegador para comprobar tus respuestas.</p></noscript>
+        <!-- Adaptación de la autoevaluación de clase: cinco grupos de selección única. -->
+        <form id="evaluationForm">
+          <div class="progress-text" id="progreso">Pregunta 1 de 5</div>
+          <progress id="avance" max="5" value="1" aria-labelledby="progreso"></progress>
+          <div id="preguntas">
+            <fieldset class="question" data-respuesta="7" data-pista="Empieza en 4 y cuenta tres pasos hacia adelante." data-explicacion="4 + 3 = 7. Hay 7 lápices.">
+              <legend tabindex="-1">Tengo 4 lápices azules y 3 amarillos. ¿Cuántos lápices tengo en total?</legend>
+              <div class="options">
+                <label class="choice"><input class="form-check-input" type="radio" name="q1" value="6" required> <span>6</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q1" value="7" required> <span>7</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q1" value="8" required> <span>8</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="question" data-respuesta="7" data-pista="Puedes quitar primero 2 para llegar a 10 y después quitar las otras 3." data-explicacion="12 − 5 = 7. Quedan 7 mandarinas." hidden disabled>
+              <legend tabindex="-1">Había 12 mandarinas en una canasta. Si saco 5, ¿cuántas quedan?</legend>
+              <div class="options">
+                <label class="choice"><input class="form-check-input" type="radio" name="q2" value="7" required> <span>7</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q2" value="8" required> <span>8</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q2" value="17" required> <span>17</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="question" data-respuesta="12" data-pista="Dibuja tres estantes y pon cuatro marcas en cada uno." data-explicacion="3 × 4 = 12. Guardé 12 libros." hidden disabled>
+              <legend tabindex="-1">Pongo 4 libros en cada uno de mis 3 estantes. ¿Cuántos libros guardé?</legend>
+              <div class="options">
+                <label class="choice"><input class="form-check-input" type="radio" name="q3" value="7" required> <span>7</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q3" value="9" required> <span>9</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q3" value="12" required> <span>12</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="question" data-respuesta="4" data-pista="Dibuja cuatro círculos y reparte una ficha por turno hasta usar las 16." data-explicacion="16 ÷ 4 = 4. Cada amigo recibe 4 fichas." hidden disabled>
+              <legend tabindex="-1">Reparto 16 fichas por igual entre 4 amigos. ¿Cuántas recibe cada uno?</legend>
+              <div class="options">
+                <label class="choice"><input class="form-check-input" type="radio" name="q4" value="4" required> <span>4</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q4" value="8" required> <span>8</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q4" value="12" required> <span>12</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="question" data-respuesta="5" data-pista="Primero junta todas las manzanas. Luego separa el total en dos grupos iguales." data-explicacion="6 + 4 = 10 y 10 ÷ 2 = 5. Hay 5 manzanas en cada canasta." hidden disabled>
+              <legend tabindex="-1">Junto 6 manzanas rojas y 4 verdes. Las reparto por igual en 2 canastas. ¿Cuántas van en cada una?</legend>
+              <div class="options">
+                <label class="choice"><input class="form-check-input" type="radio" name="q5" value="4" required> <span>4</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q5" value="10" required> <span>10</span></label>
+                <label class="choice"><input class="form-check-input" type="radio" name="q5" value="5" required> <span>5</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <button type="button" class="hint-button" id="ver-pista" aria-expanded="false" aria-controls="pista">Ver una pista</button>
+          <div id="apoyo-visual" class="apoyo-visual" hidden>
+            <img id="gato-apoyo" src="recursos/senor-gato-pista.webp" width="384" height="384" alt="" decoding="async">
+            <p id="pista" class="hint-box" hidden></p>
+            <p id="comentario" class="feedback" role="status" tabindex="-1" hidden></p>
+          </div>
+          <div class="action-row">
+            <button type="submit" id="comprobar" class="btn btn-ink">Comprobar respuesta</button>
+            <button type="button" id="siguiente" class="btn btn-ink" hidden>Siguiente pregunta</button>
+          </div>
+        </form>
+        <section id="result" aria-labelledby="resultado-titulo" hidden>
+          <span class="paper-label">Misión completada</span>
+          <h2 id="resultado-titulo" tabindex="-1">Tu resultado</h2>
+          <p class="score" id="puntaje"></p>
+          <p id="mensaje-final"></p>
+          <div id="repaso"></div>
+          <div class="result-buttons">
+            <button type="button" class="btn btn-ink" id="reintentar">Volver a practicar</button>
+            <a href="practica.html#misiones" class="back-link">Elegir otra misión</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span><strong>Aprende y Crea</strong> <span aria-hidden="true">/</span> MateAventura</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+  </footer>
+</body>
+</html>
